@@ -1,0 +1,57 @@
+CARPE DRACO: NỘI DUNG ĐỂ COPY KHI ĐĂNG GAME
+Phần chữ dán lên trang viết bằng tiếng Anh vì người chơi trên itch.io và CrazyGames chủ yếu dùng tiếng Anh.
+
+
+==================== 1. CHỮ DÙNG CHUNG ====================
+
+Tên game:
+Carpe Draco
+
+Mô tả ngắn (một câu):
+Hold to dive, let go to leap. Take one small carp over nine waterfalls and become a dragon.
+
+Mô tả dài:
+An old story says that a carp brave enough to leap the Dragon Gate turns into a dragon. This one has nine waterfalls to clear and a fishing net right behind it.
+
+Everything runs on one button. Hold to dive, let go to leap, and press again just as you land for a perfect dive. A streak of perfect dives makes you faster and makes every pearl worth more.
+
+- Nine waterfalls, and a new change to your carp after each one: whiskers, golden scales, antlers, claws
+- Turn into a dragon, fly above the clouds, then see how far you can go
+- Dodge sampans, fish hooks, rocks and herons, and bounce off floating lanterns
+- Spend pearls on upgrades and seven carp skins
+- Missions, English and Vietnamese text, keyboard, mouse and touch
+
+Cách điều khiển:
+Hold Space, the mouse button or a finger to dive. Let go to leap. P pauses, M mutes.
+
+Dòng công khai về AI (nên giữ lại trong mô tả):
+Made with AI: the code, art, music and text were created with Claude by Anthropic.
+
+Từ khóa (tags):
+arcade, endless-runner, one-button, fish, dragons, casual, 2d, cute, singleplayer, vietnam
+
+
+==================== 2. ITCH.IO ====================
+
+1. Vào itch.io, tạo tài khoản, chọn "Upload new project".
+2. Title và Short description: lấy ở mục 1.
+3. Kind of project: HTML.
+4. Pricing: "$0 or donate" để người chơi ủng hộ tùy ý.
+5. Uploads: tải lên carpe-draco-itch.zip, tích "This file will be played in the browser".
+6. Embed options: Viewport 960 x 540, tích "Mobile friendly" và "Fullscreen button".
+7. Description: dán mô tả dài, kèm dòng công khai về AI.
+8. Genre: Action. Tags: lấy ở mục 1.
+9. Mục khai báo AI (AI disclosure): chọn Yes, rồi chọn cả Graphics, Sound, Text & Dialog và Code.
+10. Cover image: cover-itch-630x500.png. Screenshots: 5 file screenshot.
+11. Lưu ở chế độ Draft, tự chơi thử trên trang đó, rồi mới chuyển sang Public.
+
+
+==================== 3. CRAZYGAMES ====================
+
+1. Vào developer.crazygames.com, tạo tài khoản nhà phát triển.
+2. Tạo game mới, loại HTML5, tải lên carpe-draco-crazygames.zip (bản này đã gắn sẵn SDK của họ).
+3. Chọn có lưu tiến trình (Progress Save / Data Module), nếu không game sẽ chỉ lưu trên từng trình duyệt.
+4. Orientation: chơi được cả ngang lẫn dọc. Hỗ trợ điện thoại: có.
+5. Ảnh bìa: cover-1920x1080.png, cover-800x1200.png, cover-800x800.png.
+6. Video: preview-landscape-1920x1080.mp4 và preview-portrait-1080x1620.mp4.
+7. Bấm Preview trên trang của họ để chơi thử bản có SDK thật, rồi mới gửi duyệt.
